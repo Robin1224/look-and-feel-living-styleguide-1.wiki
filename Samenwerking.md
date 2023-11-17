@@ -2,9 +2,17 @@
 
 >
 
->
+> Robin
+* Homepagina
+* Navigatie
+* Project setup
+* Voorbereiding
+  * Benchmark
+  * Kleurenpaletten zoeken
+  * Font sizes
+  * Iconen bron uitkiezen
 
->Tessa
+> Tessa
 * Kleur
 * Typografie
 * Iconografie
