@@ -16,6 +16,7 @@
 * Kleur
 * Typografie
 * Iconografie
+   * Letterype zoeken voor op de website
 
 
 
