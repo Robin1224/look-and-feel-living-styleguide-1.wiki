@@ -19,9 +19,6 @@
    * Letterype zoeken voor op de website
 
 
->Primie 
 
-*Navigatie 
-*Forms
-*media
-  *benchmark test
+
+
