@@ -19,10 +19,9 @@
    * Letterype zoeken voor op de website
 
 > Previen 
-
-*navigatie 
-*form
-*media  
+* navigatie 
+* form 
+* media
 
 
 
